@@ -1,0 +1,7 @@
+﻿scenario,node_count,edge_count,density,n_components,largest_cc_size,largest_cc_ratio,removed_node,removed_node_centrality,fragmentation_occurred,yorum
+Senaryo 1 - Önce (Degree),30,374,0.8598,2,29,0.9667,Kahve Durağı Samsun,0.931034,,
+Senaryo 1 - Sonra (Degree Kaldırıldı),29,347,0.8547,2,28,0.9655,Kahve Durağı Samsun,0.931034,,"[Senaryo 1 - Sonra (Degree Kaldırıldı)] 'Kahve Durağı Samsun' kaldırıldı. Edge kaybı: 27, Bileşen değişimi: +0, Yoğunluk değişimi: -0.0051. → Ağ bütünlüğünü korudu."
+Senaryo 2 - Önce (Betweenness),30,374,0.8598,2,29,0.9667,Cafe Milode,0.098522,,
+Senaryo 2 - Sonra (Betweenness Kaldırıldı),29,349,0.8596,3,27,0.931,Cafe Milode,0.098522,True,"[Senaryo 2 - Sonra (Betweenness Kaldırıldı)] 'Cafe Milode' kaldırıldı. Edge kaybı: 25, Bileşen değişimi: +1, Yoğunluk değişimi: -0.0002. → Ağ parçalandı (bağlantısallık azaldı)."
+Senaryo 3 - Önce (Rastgele),30,374,0.8598,2,29,0.9667,Yalı Cafe,,,
+Senaryo 3 - Sonra (Rastgele Kaldırıldı),29,347,0.8547,2,28,0.9655,Yalı Cafe,,,"[Senaryo 3 - Sonra (Rastgele Kaldırıldı)] 'Yalı Cafe' kaldırıldı. Edge kaybı: 27, Bileşen değişimi: +0, Yoğunluk değişimi: -0.0051. → Ağ bütünlüğünü korudu."

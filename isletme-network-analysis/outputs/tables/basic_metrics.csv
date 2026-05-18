@@ -1,0 +1,13 @@
+﻿metric,value
+node_count,30.0
+edge_count,230.0
+density,0.5287
+avg_degree,15.3333
+max_degree,23.0
+min_degree,1.0
+diameter,5.0
+avg_shortest_path,1.8483
+avg_clustering,0.5742
+n_components,1.0
+largest_cc_size,30.0
+largest_cc_ratio,1.0

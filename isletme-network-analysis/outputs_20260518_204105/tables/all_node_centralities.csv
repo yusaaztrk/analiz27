@@ -1,0 +1,11 @@
+﻿node,degree,degree_centrality,betweenness_centrality,closeness_centrality,eigenvector_centrality,pagerank
+MADO Samsun Atakum,9,1.0,0.0,1.0,0.385026,0.125491
+The Orjin,9,1.0,0.055556,1.0,0.364281,0.121404
+Palmiye Kafe Plaj,9,1.0,0.0,1.0,0.376049,0.123117
+Taşocak Sahil Exclusive,8,0.888889,0.0,0.9,0.366944,0.114193
+Yemen Kahvesi Samsun,8,0.888889,0.0,0.9,0.369863,0.115763
+The Cakery Patisserie,7,0.777778,0.055556,0.818182,0.213519,0.074484
+Çobanlı İskele Kafe,7,0.777778,0.0,0.818182,0.23181,0.080153
+Gua Coffee Company Atakum,7,0.777778,0.027778,0.818182,0.284278,0.089029
+Yeni Nesil Millet Çay Bahçesi,6,0.666667,0.055556,0.75,0.173953,0.065649
+Yalı Cafe,6,0.666667,0.0,0.75,0.309507,0.090717

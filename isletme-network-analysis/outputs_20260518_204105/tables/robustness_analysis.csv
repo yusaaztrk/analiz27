@@ -1,0 +1,7 @@
+﻿scenario,node_count,edge_count,density,n_components,largest_cc_size,largest_cc_ratio,removed_node,removed_node_centrality,fragmentation_occurred,yorum
+Senaryo 1 - Önce (Degree),10,38,0.8444,1,10,1.0,MADO Samsun Atakum,1.0,,
+Senaryo 1 - Sonra (Degree Kaldırıldı),9,29,0.8056,1,9,1.0,MADO Samsun Atakum,1.0,,"[Senaryo 1 - Sonra (Degree Kaldırıldı)] 'MADO Samsun Atakum' kaldırıldı. Edge kaybı: 9, Bileşen değişimi: +0, Yoğunluk değişimi: -0.0388. → Ağ bütünlüğünü korudu."
+Senaryo 2 - Önce (Betweenness),10,38,0.8444,1,10,1.0,The Cakery Patisserie,0.055556,,
+Senaryo 2 - Sonra (Betweenness Kaldırıldı),9,31,0.8611,1,9,1.0,The Cakery Patisserie,0.055556,False,"[Senaryo 2 - Sonra (Betweenness Kaldırıldı)] 'The Cakery Patisserie' kaldırıldı. Edge kaybı: 7, Bileşen değişimi: +0, Yoğunluk değişimi: +0.0167. → Ağ bütünlüğünü korudu."
+Senaryo 3 - Önce (Rastgele),10,38,0.8444,1,10,1.0,Çobanlı İskele Kafe,,,
+Senaryo 3 - Sonra (Rastgele Kaldırıldı),9,31,0.8611,1,9,1.0,Çobanlı İskele Kafe,,,"[Senaryo 3 - Sonra (Rastgele Kaldırıldı)] 'Çobanlı İskele Kafe' kaldırıldı. Edge kaybı: 7, Bileşen değişimi: +0, Yoğunluk değişimi: +0.0167. → Ağ bütünlüğünü korudu."

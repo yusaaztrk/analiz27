@@ -1,0 +1,7 @@
+﻿scenario,node_count,edge_count,density,n_components,largest_cc_size,largest_cc_ratio,removed_node,removed_node_centrality,fragmentation_occurred,yorum
+Senaryo 1 - Önce (Degree),30,230,0.5287,1,30,1.0,Dospresso Coffee & Donut Samsun,0.793103,,
+Senaryo 1 - Sonra (Degree Kaldırıldı),29,207,0.5099,1,29,1.0,Dospresso Coffee & Donut Samsun,0.793103,,"[Senaryo 1 - Sonra (Degree Kaldırıldı)] 'Dospresso Coffee & Donut Samsun' kaldırıldı. Edge kaybı: 23, Bileşen değişimi: +0, Yoğunluk değişimi: -0.0188. → Ağ bütünlüğünü korudu."
+Senaryo 2 - Önce (Betweenness),30,230,0.5287,1,30,1.0,Patili Kafe Atölye,0.167488,,
+Senaryo 2 - Sonra (Betweenness Kaldırıldı),29,219,0.5394,1,29,1.0,Patili Kafe Atölye,0.167488,False,"[Senaryo 2 - Sonra (Betweenness Kaldırıldı)] 'Patili Kafe Atölye' kaldırıldı. Edge kaybı: 11, Bileşen değişimi: +0, Yoğunluk değişimi: +0.0107. → Ağ bütünlüğünü korudu."
+Senaryo 3 - Önce (Rastgele),30,230,0.5287,1,30,1.0,The Orjin,,,
+Senaryo 3 - Sonra (Rastgele Kaldırıldı),29,212,0.5222,1,29,1.0,The Orjin,,,"[Senaryo 3 - Sonra (Rastgele Kaldırıldı)] 'The Orjin' kaldırıldı. Edge kaybı: 18, Bileşen değişimi: +0, Yoğunluk değişimi: -0.0065. → Ağ bütünlüğünü korudu."

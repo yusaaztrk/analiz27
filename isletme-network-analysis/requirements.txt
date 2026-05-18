@@ -1,0 +1,13 @@
+selenium
+pandas
+numpy
+networkx
+matplotlib
+scikit-learn
+openpyxl
+python-louvain
+tqdm
+scipy
+webdriver-manager
+requests
+chardet

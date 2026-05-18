@@ -1,0 +1,231 @@
+﻿source,target,weight,competition_score,location_similarity,rating_similarity,review_similarity,text_similarity,category_similarity
+Select Cafe Bistro,Atakule Utku Kafe,0.4576,0.4576,0.6927,0.94,0.412,0.0,0.0
+Select Cafe Bistro,ES COFFEE,0.5162,0.5162,0.735,1.0,0.6378,0.0,0.0
+Select Cafe Bistro,Funny Fun Oyun dünyası cafe,0.4965,0.4965,0.5663,0.96,0.8978,0.0,0.0
+Select Cafe Bistro,Cafe Milode,0.4292,0.4292,0.7391,0.94,0.13,0.0,0.0
+Deniz Kızı Cafe,Eliminaltı cafe restoran,0.507,0.507,0.5032,0.96,0.7604,0.0,1.0
+Deniz Kızı Cafe,Meshk Patisserie,0.5209,0.5209,0.7189,0.9,0.8352,0.0,0.0
+Deniz Kızı Cafe,Palmiye Kafe Plaj,0.616,0.616,0.8004,0.96,0.8923,0.0,1.0
+Deniz Kızı Cafe,Bakku Coffee,0.5309,0.5309,0.6225,0.98,0.9873,0.0,0.0
+Deniz Kızı Cafe,Cafe Home,0.4353,0.4353,0.3972,0.98,0.8008,0.0,0.0
+Deniz Kızı Cafe,Taşocak Sahil Exclusive,0.4989,0.4989,0.4468,0.96,0.8189,0.0,1.0
+Deniz Kızı Cafe,PastaHane,0.6012,0.6012,0.9022,0.98,0.8971,0.0,0.0
+Deniz Kızı Cafe,Hayal Kahvesi Samsun,0.5305,0.5305,0.7019,0.94,0.8796,0.0,0.0
+Deniz Kızı Cafe,Luuq Coffee Samsun Atakum,0.4467,0.4467,0.4348,0.92,0.8816,0.0,0.0
+Deniz Kızı Cafe,MADAMIN KAHVESİ SAMSUN,0.4591,0.4591,0.4036,0.94,1.0,0.0,0.0
+Deniz Kızı Cafe,Passage Coffee & Kitchen,0.5554,0.5554,0.5386,0.98,0.9852,0.0,1.0
+Deniz Kızı Cafe,bakku Roastery&Bakery Atakent,0.4554,0.4554,0.5752,0.94,0.6325,0.0,0.0
+Deniz Kızı Cafe,Baraka Cafe & Restaurant,0.5136,0.5136,0.4998,0.98,0.7842,0.0,1.0
+Deniz Kızı Cafe,Colombia Coffee Samsun Ömürevleri,0.6308,0.6308,0.8465,0.96,0.8992,0.0,1.0
+Deniz Kızı Cafe,The Orjin,0.4902,0.4902,0.6017,0.98,0.7581,0.0,0.0
+Deniz Kızı Cafe,Limon da Cafe,0.4112,0.4112,0.2843,0.96,0.8926,0.0,0.0
+Deniz Kızı Cafe,Yalı Cafe,0.4198,0.4198,0.2107,0.9,0.8437,0.0,1.0
+Deniz Kızı Cafe,Dospresso Coffee & Donut Samsun,0.6619,0.6619,0.8959,0.98,0.9809,0.0,1.0
+Deniz Kızı Cafe,The Cakery Patisserie,0.5756,0.5756,0.8912,0.9,0.8547,0.0,0.0
+Deniz Kızı Cafe,MADO Samsun Atakum,0.4945,0.4945,0.5967,0.98,0.7967,0.0,0.0
+Deniz Kızı Cafe,Nefes Et Lokantası,0.44,0.44,0.3451,0.96,0.963,0.0,0.0
+Deniz Kızı Cafe,Çobanlı İskele Kafe,0.5858,0.5858,0.8014,1.0,0.9689,0.0,0.0
+Eliminaltı cafe restoran,Patili Kafe Atölye,0.4536,0.4536,0.6922,0.9,0.4399,0.0,0.0
+Eliminaltı cafe restoran,Meshk Patisserie,0.4932,0.4932,0.6997,0.94,0.6351,0.0,0.0
+Eliminaltı cafe restoran,Palmiye Kafe Plaj,0.524,0.524,0.6276,0.92,0.6785,0.0,1.0
+Eliminaltı cafe restoran,Bakku Coffee,0.5526,0.5526,0.8035,0.98,0.7702,0.0,0.0
+Eliminaltı cafe restoran,Cafe Home,0.517,0.517,0.7657,0.98,0.6089,0.0,0.0
+Eliminaltı cafe restoran,Taşocak Sahil Exclusive,0.5824,0.5824,0.8501,0.92,0.6227,0.0,1.0
+Eliminaltı cafe restoran,PastaHane,0.4467,0.4467,0.5211,0.94,0.6822,0.0,0.0
+Eliminaltı cafe restoran,Luuq Coffee Samsun Atakum,0.5575,0.5575,0.8403,0.88,0.8626,0.0,0.0
+Eliminaltı cafe restoran,Passage Coffee & Kitchen,0.44,0.44,0.2719,0.98,0.7492,0.0,1.0
+Eliminaltı cafe restoran,bakku Roastery&Bakery Atakent,0.4082,0.4082,0.2913,0.98,0.8317,0.0,0.0
+Eliminaltı cafe restoran,Baraka Cafe & Restaurant,0.6556,0.6556,0.907,0.94,0.9697,0.0,1.0
+Eliminaltı cafe restoran,Colombia Coffee Samsun Ömürevleri,0.5309,0.5309,0.5944,1.0,0.6838,0.0,1.0
+Eliminaltı cafe restoran,Funny Fun Oyun dünyası cafe,0.4115,0.4115,0.2779,0.9,0.9874,0.0,0.0
+Eliminaltı cafe restoran,Yalı Cafe,0.4412,0.4412,0.4099,0.86,0.6416,0.0,1.0
+Eliminaltı cafe restoran,Dospresso Coffee & Donut Samsun,0.5298,0.5298,0.5583,0.98,0.7752,0.0,1.0
+Eliminaltı cafe restoran,The Cakery Patisserie,0.4651,0.4651,0.4788,0.94,0.8897,0.0,0.0
+Eliminaltı cafe restoran,MADO Samsun Atakum,0.5292,0.5292,0.8345,0.94,0.6059,0.0,0.0
+Eliminaltı cafe restoran,Çobanlı İskele Kafe,0.4494,0.4494,0.4656,0.96,0.7848,0.0,0.0
+Patili Kafe Atölye,Atakule Utku Kafe,0.4281,0.4281,0.1339,0.98,0.9464,0.0,1.0
+Patili Kafe Atölye,Meshk Patisserie,0.4353,0.4353,0.6713,0.96,0.2794,0.0,0.0
+Patili Kafe Atölye,Bakku Coffee,0.4822,0.4822,0.6845,0.88,0.3388,0.0,1.0
+Patili Kafe Atölye,Luuq Coffee Samsun Atakum,0.4399,0.4399,0.5898,0.78,0.3794,0.0,1.0
+Patili Kafe Atölye,bakku Roastery&Bakery Atakent,0.4139,0.4139,0.3353,0.92,0.5289,0.0,1.0
+Patili Kafe Atölye,Baraka Cafe & Restaurant,0.4581,0.4581,0.7536,0.84,0.4265,0.0,0.0
+Patili Kafe Atölye,Colombia Coffee Samsun Ömürevleri,0.4093,0.4093,0.6139,0.9,0.3008,0.0,0.0
+Patili Kafe Atölye,Dospresso Coffee & Donut Samsun,0.4057,0.4057,0.595,0.88,0.341,0.0,0.0
+Patili Kafe Atölye,The Cakery Patisserie,0.4131,0.4131,0.5413,0.96,0.3914,0.0,0.0
+Patili Kafe Atölye,MADO Samsun Atakum,0.4121,0.4121,0.6803,0.84,0.2665,0.0,0.0
+Atakule Utku Kafe,ES COFFEE,0.4716,0.4716,0.6224,0.94,0.646,0.0,0.0
+Atakule Utku Kafe,Cafe Milode,0.6257,0.6257,0.684,1.0,0.3155,0.5774,0.0
+Meshk Patisserie,Palmiye Kafe Plaj,0.5814,0.5814,0.8967,0.86,0.936,0.0,0.0
+Meshk Patisserie,Bakku Coffee,0.5671,0.5671,0.8648,0.92,0.8246,0.0,0.0
+Meshk Patisserie,Cafe Home,0.493,0.493,0.5506,0.92,0.9587,0.0,0.0
+Meshk Patisserie,Taşocak Sahil Exclusive,0.5049,0.5049,0.6194,0.86,0.9804,0.0,0.0
+Meshk Patisserie,PastaHane,0.5363,0.5363,0.7355,0.88,0.931,0.0,0.0
+Meshk Patisserie,Hayal Kahvesi Samsun,0.462,0.462,0.5053,0.84,0.9495,0.0,0.0
+Meshk Patisserie,Luuq Coffee Samsun Atakum,0.4555,0.4555,0.6036,0.82,0.7363,0.0,0.0
+Meshk Patisserie,MADAMIN KAHVESİ SAMSUN,0.4043,0.4043,0.2902,0.96,0.8352,0.0,0.0
+Meshk Patisserie,Passage Coffee & Kitchen,0.4274,0.4274,0.3876,0.92,0.8478,0.0,0.0
+Meshk Patisserie,Baraka Cafe & Restaurant,0.4807,0.4807,0.6883,0.88,0.655,0.0,0.0
+Meshk Patisserie,Colombia Coffee Samsun Ömürevleri,0.5819,0.5819,0.8485,0.94,0.9289,0.0,0.0
+Meshk Patisserie,The Orjin,0.4501,0.4501,0.433,0.92,0.9077,0.0,0.0
+Meshk Patisserie,Limon da Cafe,0.4115,0.4115,0.2057,0.94,0.7455,0.0,1.0
+Meshk Patisserie,Dospresso Coffee & Donut Samsun,0.5454,0.5454,0.7949,0.92,0.8193,0.0,0.0
+Meshk Patisserie,The Cakery Patisserie,0.51,0.51,0.6766,1.0,0.7138,0.0,0.0
+Meshk Patisserie,MADO Samsun Atakum,0.5676,0.5676,0.8285,0.88,0.9539,0.0,0.0
+Meshk Patisserie,Çobanlı İskele Kafe,0.497,0.497,0.6519,0.9,0.8093,0.0,0.0
+Palmiye Kafe Plaj,Bakku Coffee,0.5535,0.5535,0.7777,0.94,0.881,0.0,0.0
+Palmiye Kafe Plaj,Cafe Home,0.4714,0.4714,0.4961,0.94,0.8974,0.0,0.0
+Palmiye Kafe Plaj,Taşocak Sahil Exclusive,0.5551,0.5551,0.558,1.0,0.9177,0.0,1.0
+Palmiye Kafe Plaj,PastaHane,0.5872,0.5872,0.8067,0.98,0.9946,0.0,0.0
+Palmiye Kafe Plaj,Hayal Kahvesi Samsun,0.5125,0.5125,0.5619,0.98,0.9858,0.0,0.0
+Palmiye Kafe Plaj,Luuq Coffee Samsun Atakum,0.473,0.473,0.5432,0.96,0.7867,0.0,0.0
+Palmiye Kafe Plaj,MADAMIN KAHVESİ SAMSUN,0.4108,0.4108,0.3231,0.9,0.8923,0.0,0.0
+Palmiye Kafe Plaj,Passage Coffee & Kitchen,0.5032,0.5032,0.4311,0.94,0.9057,0.0,1.0
+Palmiye Kafe Plaj,bakku Roastery&Bakery Atakent,0.4029,0.4029,0.4608,0.9,0.5644,0.0,0.0
+Palmiye Kafe Plaj,Baraka Cafe & Restaurant,0.5364,0.5364,0.6183,0.98,0.6998,0.0,1.0
+Palmiye Kafe Plaj,Colombia Coffee Samsun Ömürevleri,0.6648,0.6648,0.9397,0.92,0.9924,0.0,1.0
+Palmiye Kafe Plaj,The Orjin,0.4599,0.4599,0.4817,0.94,0.8496,0.0,0.0
+Palmiye Kafe Plaj,Yalı Cafe,0.4587,0.4587,0.263,0.94,0.9455,0.0,1.0
+Palmiye Kafe Plaj,Dospresso Coffee & Donut Samsun,0.6328,0.6328,0.8784,0.94,0.8753,0.0,1.0
+Palmiye Kafe Plaj,The Cakery Patisserie,0.5099,0.5099,0.7452,0.86,0.7626,0.0,0.0
+Palmiye Kafe Plaj,MADO Samsun Atakum,0.5536,0.5536,0.7455,0.98,0.8929,0.0,0.0
+Palmiye Kafe Plaj,Nefes Et Lokantası,0.4118,0.4118,0.2763,1.0,0.8593,0.0,0.0
+Palmiye Kafe Plaj,Çobanlı İskele Kafe,0.5374,0.5374,0.7189,0.96,0.8646,0.0,0.0
+Bakku Coffee,Cafe Home,0.5096,0.5096,0.6367,1.0,0.7906,0.0,0.0
+Bakku Coffee,Taşocak Sahil Exclusive,0.5241,0.5241,0.7162,0.94,0.8085,0.0,0.0
+Bakku Coffee,PastaHane,0.5159,0.5159,0.6367,0.96,0.8857,0.0,0.0
+Bakku Coffee,Hayal Kahvesi Samsun,0.4454,0.4454,0.4372,0.92,0.8685,0.0,0.0
+Bakku Coffee,Luuq Coffee Samsun Atakum,0.5733,0.5733,0.698,0.9,0.8929,0.0,1.0
+Bakku Coffee,MADAMIN KAHVESİ SAMSUN,0.4655,0.4655,0.2512,0.96,0.9873,0.0,1.0
+Bakku Coffee,Passage Coffee & Kitchen,0.4465,0.4465,0.3354,1.0,0.9727,0.0,0.0
+Bakku Coffee,bakku Roastery&Bakery Atakent,0.4457,0.4457,0.3587,0.96,0.6406,0.0,1.0
+Bakku Coffee,Baraka Cafe & Restaurant,0.5433,0.5433,0.774,0.96,0.7943,0.0,0.0
+Bakku Coffee,Colombia Coffee Samsun Ömürevleri,0.5494,0.5494,0.734,0.98,0.8878,0.0,0.0
+Bakku Coffee,The Orjin,0.4247,0.4247,0.3747,1.0,0.7485,0.0,0.0
+Bakku Coffee,Yalı Cafe,0.4021,0.4021,0.3373,0.88,0.833,0.0,0.0
+Bakku Coffee,Dospresso Coffee & Donut Samsun,0.5552,0.5552,0.6874,1.0,0.9935,0.0,0.0
+Bakku Coffee,The Cakery Patisserie,0.4895,0.4895,0.5854,0.92,0.8657,0.0,0.0
+Bakku Coffee,MADO Samsun Atakum,0.5974,0.5974,0.9581,0.96,0.7866,0.0,0.0
+Bakku Coffee,Çobanlı İskele Kafe,0.5168,0.5168,0.5787,0.98,0.9814,0.0,0.0
+ES COFFEE,Funny Fun Oyun dünyası cafe,0.4308,0.4308,0.4409,0.96,0.7104,0.0,0.0
+ES COFFEE,Cafe Milode,0.5377,0.5377,0.8972,0.94,0.2038,0.0,1.0
+Cafe Home,Taşocak Sahil Exclusive,0.6014,0.6014,0.889,0.94,0.9779,0.0,0.0
+Cafe Home,PastaHane,0.4476,0.4476,0.4057,0.96,0.8926,0.0,0.0
+Cafe Home,Hayal Kahvesi Samsun,0.4542,0.4542,0.2788,0.92,0.9103,0.0,1.0
+Cafe Home,Luuq Coffee Samsun Atakum,0.5589,0.5589,0.91,0.9,0.706,0.0,0.0
+Cafe Home,Baraka Cafe & Restaurant,0.5019,0.5019,0.7191,0.96,0.628,0.0,0.0
+Cafe Home,Colombia Coffee Samsun Ömürevleri,0.4698,0.4698,0.4676,0.98,0.8906,0.0,0.0
+Cafe Home,The Orjin,0.4637,0.4637,0.239,1.0,0.9467,0.0,1.0
+Cafe Home,Yalı Cafe,0.4773,0.4773,0.5298,0.88,0.9491,0.0,0.0
+Cafe Home,Dospresso Coffee & Donut Samsun,0.4491,0.4491,0.4377,1.0,0.7855,0.0,0.0
+Cafe Home,MADO Samsun Atakum,0.5906,0.5906,0.6646,0.96,0.995,0.0,1.0
+Cafe Home,Çobanlı İskele Kafe,0.4771,0.4771,0.3824,0.98,0.7759,0.0,1.0
+Taşocak Sahil Exclusive,PastaHane,0.4698,0.4698,0.4563,0.98,0.9128,0.0,0.0
+Taşocak Sahil Exclusive,Hayal Kahvesi Samsun,0.4297,0.4297,0.3136,0.98,0.9309,0.0,0.0
+Taşocak Sahil Exclusive,Luuq Coffee Samsun Atakum,0.5905,0.5905,0.9672,0.96,0.7219,0.0,0.0
+Taşocak Sahil Exclusive,Passage Coffee & Kitchen,0.4349,0.4349,0.2406,0.94,0.8311,0.0,1.0
+Taşocak Sahil Exclusive,Baraka Cafe & Restaurant,0.5775,0.5775,0.784,0.98,0.6422,0.0,1.0
+Taşocak Sahil Exclusive,Colombia Coffee Samsun Ömürevleri,0.5284,0.5284,0.5259,0.92,0.9107,0.0,1.0
+Taşocak Sahil Exclusive,The Orjin,0.4075,0.4075,0.2688,0.94,0.9258,0.0,0.0
+Taşocak Sahil Exclusive,Yalı Cafe,0.5249,0.5249,0.471,0.94,0.9706,0.0,1.0
+Taşocak Sahil Exclusive,Dospresso Coffee & Donut Samsun,0.5062,0.5062,0.4923,0.94,0.8032,0.0,1.0
+Taşocak Sahil Exclusive,The Cakery Patisserie,0.4028,0.4028,0.4194,0.86,0.6999,0.0,0.0
+Taşocak Sahil Exclusive,MADO Samsun Atakum,0.5662,0.5662,0.7475,0.98,0.973,0.0,0.0
+Taşocak Sahil Exclusive,Çobanlı İskele Kafe,0.4394,0.4394,0.4279,0.96,0.7934,0.0,0.0
+PastaHane,Hayal Kahvesi Samsun,0.5418,0.5418,0.6757,0.96,0.9805,0.0,0.0
+PastaHane,Luuq Coffee Samsun Atakum,0.4402,0.4402,0.4452,0.94,0.7909,0.0,0.0
+PastaHane,MADAMIN KAHVESİ SAMSUN,0.435,0.435,0.3881,0.92,0.8971,0.0,0.0
+PastaHane,Passage Coffee & Kitchen,0.4845,0.4845,0.5197,0.96,0.9106,0.0,0.0
+PastaHane,bakku Roastery&Bakery Atakent,0.4365,0.4365,0.5579,0.92,0.5674,0.0,0.0
+PastaHane,Baraka Cafe & Restaurant,0.4629,0.4629,0.5247,1.0,0.7035,0.0,0.0
+PastaHane,Colombia Coffee Samsun Ömürevleri,0.5951,0.5951,0.8582,0.94,0.9977,0.0,0.0
+PastaHane,The Orjin,0.4927,0.4927,0.5797,0.96,0.845,0.0,0.0
+PastaHane,Dospresso Coffee & Donut Samsun,0.5988,0.5988,0.916,0.96,0.88,0.0,0.0
+PastaHane,The Cakery Patisserie,0.5666,0.5666,0.9187,0.88,0.7667,0.0,0.0
+PastaHane,MADO Samsun Atakum,0.5162,0.5162,0.6101,1.0,0.8881,0.0,0.0
+PastaHane,Nefes Et Lokantası,0.4249,0.4249,0.3312,0.98,0.8639,0.0,0.0
+PastaHane,Çobanlı İskele Kafe,0.5436,0.5436,0.7241,0.98,0.8692,0.0,0.0
+Hayal Kahvesi Samsun,Luuq Coffee Samsun Atakum,0.4039,0.4039,0.3053,0.98,0.7755,0.0,0.0
+Hayal Kahvesi Samsun,MADAMIN KAHVESİ SAMSUN,0.48,0.48,0.5737,0.88,0.8796,0.0,0.0
+Hayal Kahvesi Samsun,Passage Coffee & Kitchen,0.548,0.548,0.7671,0.92,0.8928,0.0,0.0
+Hayal Kahvesi Samsun,bakku Roastery&Bakery Atakent,0.5052,0.5052,0.819,0.88,0.5563,0.0,0.0
+Hayal Kahvesi Samsun,Baraka Cafe & Restaurant,0.4019,0.4019,0.3548,0.96,0.6898,0.0,0.0
+Hayal Kahvesi Samsun,Colombia Coffee Samsun Ömürevleri,0.5054,0.5054,0.5956,0.9,0.9783,0.0,0.0
+Hayal Kahvesi Samsun,The Orjin,0.6203,0.6203,0.8568,0.92,0.8618,0.0,1.0
+Hayal Kahvesi Samsun,Limon da Cafe,0.4191,0.4191,0.4043,0.9,0.7852,0.0,0.0
+Hayal Kahvesi Samsun,Dospresso Coffee & Donut Samsun,0.5039,0.5039,0.6348,0.92,0.8629,0.0,0.0
+Hayal Kahvesi Samsun,The Cakery Patisserie,0.5007,0.5007,0.7332,0.84,0.7518,0.0,0.0
+Hayal Kahvesi Samsun,MADO Samsun Atakum,0.5036,0.5036,0.419,0.96,0.9058,0.0,1.0
+Hayal Kahvesi Samsun,Nefes Et Lokantası,0.52,0.52,0.4898,0.98,0.8471,0.0,1.0
+Hayal Kahvesi Samsun,Çobanlı İskele Kafe,0.565,0.565,0.6637,0.94,0.8523,0.0,1.0
+Luuq Coffee Samsun Atakum,MADAMIN KAHVESİ SAMSUN,0.4069,0.4069,0.1756,0.86,0.8816,0.0,1.0
+Luuq Coffee Samsun Atakum,bakku Roastery&Bakery Atakent,0.4047,0.4047,0.2504,0.86,0.7174,0.0,1.0
+Luuq Coffee Samsun Atakum,Baraka Cafe & Restaurant,0.5562,0.5562,0.7826,0.94,0.8895,0.0,0.0
+Luuq Coffee Samsun Atakum,Colombia Coffee Samsun Ömürevleri,0.4486,0.4486,0.5123,0.88,0.7927,0.0,0.0
+Luuq Coffee Samsun Atakum,Yalı Cafe,0.4524,0.4524,0.4829,0.98,0.7438,0.0,0.0
+Luuq Coffee Samsun Atakum,Dospresso Coffee & Donut Samsun,0.4588,0.4588,0.4798,0.9,0.8987,0.0,0.0
+Luuq Coffee Samsun Atakum,The Cakery Patisserie,0.4322,0.4322,0.4092,0.82,0.9695,0.0,0.0
+Luuq Coffee Samsun Atakum,MADO Samsun Atakum,0.5119,0.5119,0.7284,0.94,0.7024,0.0,0.0
+Luuq Coffee Samsun Atakum,Çobanlı İskele Kafe,0.4449,0.4449,0.4148,0.92,0.9099,0.0,0.0
+MADAMIN KAHVESİ SAMSUN,Passage Coffee & Kitchen,0.5638,0.5638,0.7468,0.96,0.9852,0.0,0.0
+MADAMIN KAHVESİ SAMSUN,bakku Roastery&Bakery Atakent,0.5531,0.5531,0.6942,1.0,0.6325,0.0,1.0
+MADAMIN KAHVESİ SAMSUN,Colombia Coffee Samsun Ömürevleri,0.4335,0.4335,0.342,0.98,0.8992,0.0,0.0
+MADAMIN KAHVESİ SAMSUN,The Orjin,0.5065,0.5065,0.6694,0.96,0.7581,0.0,0.0
+MADAMIN KAHVESİ SAMSUN,Limon da Cafe,0.5313,0.5313,0.6713,0.98,0.8926,0.0,0.0
+MADAMIN KAHVESİ SAMSUN,Dospresso Coffee & Donut Samsun,0.4484,0.4484,0.3642,0.96,0.9809,0.0,0.0
+MADAMIN KAHVESİ SAMSUN,The Cakery Patisserie,0.4468,0.4468,0.4219,0.96,0.8547,0.0,0.0
+MADAMIN KAHVESİ SAMSUN,Nefes Et Lokantası,0.5803,0.5803,0.8527,0.9,0.963,0.0,0.0
+MADAMIN KAHVESİ SAMSUN,Çobanlı İskele Kafe,0.4546,0.4546,0.4043,0.94,0.9689,0.0,0.0
+Passage Coffee & Kitchen,bakku Roastery&Bakery Atakent,0.5635,0.5635,0.9268,0.96,0.6231,0.0,0.0
+Passage Coffee & Kitchen,Baraka Cafe & Restaurant,0.4397,0.4397,0.2727,0.96,0.7726,0.0,1.0
+Passage Coffee & Kitchen,Colombia Coffee Samsun Ömürevleri,0.52,0.52,0.4568,0.98,0.9127,0.0,1.0
+Passage Coffee & Kitchen,The Orjin,0.5839,0.5839,0.8951,1.0,0.7695,0.0,0.0
+Passage Coffee & Kitchen,Limon da Cafe,0.4849,0.4849,0.5234,0.98,0.8794,0.0,0.0
+Passage Coffee & Kitchen,Dospresso Coffee & Donut Samsun,0.5411,0.5411,0.487,1.0,0.9664,0.0,1.0
+Passage Coffee & Kitchen,The Cakery Patisserie,0.4798,0.4798,0.5649,0.92,0.842,0.0,0.0
+Passage Coffee & Kitchen,MADO Samsun Atakum,0.4097,0.4097,0.3215,0.96,0.8087,0.0,0.0
+Passage Coffee & Kitchen,Nefes Et Lokantası,0.5214,0.5214,0.637,0.94,0.9487,0.0,0.0
+Passage Coffee & Kitchen,Çobanlı İskele Kafe,0.497,0.497,0.5261,0.98,0.9546,0.0,0.0
+bakku Roastery&Bakery Atakent,Colombia Coffee Samsun Ömürevleri,0.4279,0.4279,0.4887,0.98,0.5687,0.0,0.0
+bakku Roastery&Bakery Atakent,The Orjin,0.5474,0.5474,0.9449,0.96,0.4795,0.0,0.0
+bakku Roastery&Bakery Atakent,Limon da Cafe,0.4504,0.4504,0.4936,0.98,0.7086,0.0,0.0
+bakku Roastery&Bakery Atakent,Dospresso Coffee & Donut Samsun,0.4451,0.4451,0.5214,0.96,0.6448,0.0,0.0
+bakku Roastery&Bakery Atakent,The Cakery Patisserie,0.4851,0.4851,0.6069,0.96,0.74,0.0,0.0
+bakku Roastery&Bakery Atakent,Nefes Et Lokantası,0.4561,0.4561,0.5919,0.9,0.6568,0.0,0.0
+bakku Roastery&Bakery Atakent,Çobanlı İskele Kafe,0.4515,0.4515,0.5519,0.94,0.6528,0.0,0.0
+Selanik Kafe,Cafe Milode,0.4437,0.4437,0.3124,1.0,1.0,0.0,0.0
+Baraka Cafe & Restaurant,Colombia Coffee Samsun Ömürevleri,0.5207,0.5207,0.5897,0.94,0.7051,0.0,1.0
+Baraka Cafe & Restaurant,Funny Fun Oyun dünyası cafe,0.4011,0.4011,0.2861,0.84,0.982,0.0,0.0
+Baraka Cafe & Restaurant,Yalı Cafe,0.4518,0.4518,0.3953,0.92,0.6616,0.0,1.0
+Baraka Cafe & Restaurant,Dospresso Coffee & Donut Samsun,0.529,0.529,0.5569,0.96,0.7995,0.0,1.0
+Baraka Cafe & Restaurant,The Cakery Patisserie,0.4584,0.4584,0.4825,0.88,0.9176,0.0,0.0
+Baraka Cafe & Restaurant,MADO Samsun Atakum,0.5323,0.5323,0.7952,1.0,0.6248,0.0,0.0
+Baraka Cafe & Restaurant,Çobanlı İskele Kafe,0.4525,0.4525,0.4504,0.98,0.8094,0.0,0.0
+Colombia Coffee Samsun Ömürevleri,The Orjin,0.4756,0.4756,0.5103,0.98,0.8431,0.0,0.0
+Colombia Coffee Samsun Ömürevleri,Yalı Cafe,0.4371,0.4371,0.2477,0.86,0.9383,0.0,1.0
+Colombia Coffee Samsun Ömürevleri,Dospresso Coffee & Donut Samsun,0.6587,0.6587,0.9348,0.98,0.882,0.0,1.0
+Colombia Coffee Samsun Ömürevleri,The Cakery Patisserie,0.5412,0.5412,0.793,0.94,0.7685,0.0,0.0
+Colombia Coffee Samsun Ömürevleri,MADO Samsun Atakum,0.5319,0.5319,0.7033,0.94,0.8861,0.0,0.0
+Colombia Coffee Samsun Ömürevleri,Nefes Et Lokantası,0.4016,0.4016,0.2923,0.92,0.8659,0.0,0.0
+Colombia Coffee Samsun Ömürevleri,Çobanlı İskele Kafe,0.5432,0.5432,0.7351,0.96,0.8712,0.0,0.0
+The Orjin,Limon da Cafe,0.4384,0.4384,0.4697,0.98,0.6767,0.0,0.0
+The Orjin,Dospresso Coffee & Donut Samsun,0.4747,0.4747,0.5439,1.0,0.7436,0.0,0.0
+The Orjin,The Cakery Patisserie,0.4701,0.4701,0.6298,0.92,0.6479,0.0,0.0
+The Orjin,MADO Samsun Atakum,0.4925,0.4925,0.3591,0.96,0.9515,0.0,1.0
+The Orjin,Nefes Et Lokantası,0.5189,0.5189,0.5713,0.94,0.73,0.0,1.0
+The Orjin,Çobanlı İskele Kafe,0.5311,0.5311,0.583,0.98,0.7345,0.0,1.0
+Limon da Cafe,Dospresso Coffee & Donut Samsun,0.4101,0.4101,0.2588,0.98,0.91,0.0,0.0
+Limon da Cafe,The Cakery Patisserie,0.4226,0.4226,0.3033,0.94,0.9575,0.0,0.0
+Limon da Cafe,Nefes Et Lokantası,0.5434,0.5434,0.7346,0.92,0.9269,0.0,0.0
+Limon da Cafe,Çobanlı İskele Kafe,0.413,0.413,0.276,0.96,0.9212,0.0,0.0
+Yalı Cafe,Dospresso Coffee & Donut Samsun,0.4197,0.4197,0.2319,0.88,0.8276,0.0,1.0
+Yalı Cafe,MADO Samsun Atakum,0.4313,0.4313,0.3521,0.92,0.9443,0.0,0.0
+Dospresso Coffee & Donut Samsun,The Cakery Patisserie,0.5692,0.5692,0.8483,0.92,0.8713,0.0,0.0
+Dospresso Coffee & Donut Samsun,MADO Samsun Atakum,0.5068,0.5068,0.6586,0.96,0.7815,0.0,0.0
+Dospresso Coffee & Donut Samsun,Nefes Et Lokantası,0.4286,0.4286,0.3111,0.94,0.9817,0.0,0.0
+Dospresso Coffee & Donut Samsun,Çobanlı İskele Kafe,0.5682,0.5682,0.7469,0.98,0.9878,0.0,0.0
+The Cakery Patisserie,MADO Samsun Atakum,0.4464,0.4464,0.5609,0.88,0.681,0.0,0.0
+The Cakery Patisserie,Nefes Et Lokantası,0.4131,0.4131,0.3599,0.86,0.8875,0.0,0.0
+The Cakery Patisserie,Çobanlı İskele Kafe,0.5293,0.5293,0.7234,0.9,0.8821,0.0,0.0
+MADO Samsun Atakum,Nefes Et Lokantası,0.4229,0.4229,0.206,0.98,0.7672,0.0,1.0
+MADO Samsun Atakum,Çobanlı İskele Kafe,0.5292,0.5292,0.5579,0.98,0.772,0.0,1.0
+Nefes Et Lokantası,Çobanlı İskele Kafe,0.4959,0.4959,0.3493,0.96,0.9939,0.0,1.0

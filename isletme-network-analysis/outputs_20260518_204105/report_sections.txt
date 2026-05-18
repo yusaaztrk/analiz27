@@ -1,0 +1,14 @@
+RAPOR BÖLÜMLERİ
+========================================
+  • 1. Proje Başlığı ve Problem Tanımı
+  • 2. Veri Seti
+  • 3. Ağ Modelleme
+  • 4. Temel Ağ Ölçütleri
+  • 5. Merkezilik Analizi
+  • 6. Topluluk Analizi
+  • 7. Görselleştirme
+  • 8. Dayanıklılık Analizi
+  • 9. Sonuç
+  • 10. Sınırlılıklar
+
+Rapor dosyası: outputs/report.md
